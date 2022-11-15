@@ -31,7 +31,7 @@
 
 Name:           ocaml
 Version:        4.11.1
-Release:        4%{?dist}.2
+Release:        5%{?dist}.2
 
 Summary:        OCaml compiler and programming environment
 
@@ -378,6 +378,10 @@ rm -f $RPM_BUILD_ROOT%{_libdir}/ocaml/eventlog_metadata
 
 
 %changelog
+* Fri Mar 11 2022 Richard W.M. Jones <rjones@redhat.com> - 4.11.1-5.2
+- Rebuild for EPEL
+resolves: rhbz#2060850
+
 * Mon Aug 09 2021 Mohan Boddu <mboddu@redhat.com> - 4.11.1-4.2
 - Rebuilt for IMA sigs, glibc 2.34, aarch64 flags
   Related: rhbz#1991688
